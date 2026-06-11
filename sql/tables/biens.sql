@@ -1,0 +1,22 @@
+create table bien(
+   id_bien VARCHAR(100) primary key,
+   surface_reelle_bati float,
+   nombre_pieces_principale int,
+   numero_volume VARCHAR(100),
+   lot1 VARCHAR(100),
+   lot1_surface_carrez VARCHAR(100),
+   lot2 VARCHAR(100),
+   lot2_surface_carrez VARCHAR(100),
+   lot3 VARCHAR(100),
+   lot3_surface_carrez VARCHAR(100),
+   lot4 VARCHAR(100),
+   lot4_surface_carrez VARCHAR(100),
+   lot5 VARCHAR(100),
+   surface_terrain int,
+   nombre_lots int,
+   lot5_surface_carrez VARCHAR(100),
+   id_parcelle VARCHAR(100)  references parcelles(id_parcelle),
+   code_nature varchar(100)  references natures(code_nature),
+   code_nature_special varchar(100)  references natures_spe(code_nature_spe),
+   type_local varchar(100)  references types_local(id_local)
+);
